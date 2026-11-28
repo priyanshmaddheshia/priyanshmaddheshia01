@@ -34,3 +34,29 @@
 - **LinkedIn:** https://www.linkedin.com/in/priyansh-maddheshia-8b6a81426/
 - **GitHub:** https://github.com/priyanshmaddheshia
 - **Email:** priyanshmaddheshia@gmail.com
+
+
+## Repository Organisation
+
+This repository is organised using a standard project layout:
+
+```text
+priyanshmaddheshia01/
+├── README.md
+├── .gitignore
+├── src/
+├── tests/
+│   └── test_main.py
+└── docs/
+    └── setup.md
+```
+
+- `src/` — application source code.
+- `tests/` — unit and integration tests.
+- `docs/` — setup instructions and project documentation.
+
+## Setup
+
+See [docs/setup.md](docs/setup.md) for prerequisites and run instructions.
+
+> The repository did not contain a `main.py` file when it was reorganised. Add your program as `src/main.py` when available, then follow the run instructions in the setup guide.
